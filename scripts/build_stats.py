@@ -26,7 +26,6 @@ EXCLUDE_LANGS = {"Jupyter Notebook"}
 QUERY = """query($login: String!) {
   user(login: $login) {
     createdAt
-    pullRequests { totalCount }
     repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 100) {
       totalCount
       nodes { languages(first: 10, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name color } } } }
@@ -82,7 +81,7 @@ def summarize(u):
             langs[n] = (size + e["size"], e["node"]["color"] or "#94a3b8")
     return dict(days=days, total=cc["contributionCalendar"]["totalContributions"],
                 commits=cc["totalCommitContributions"], repos_contrib=cc["totalRepositoriesWithContributedCommits"],
-                prs=u["pullRequests"]["totalCount"], public_repos=u["repositories"]["totalCount"],
+                years=dt.date.today().year - int(u["createdAt"][:4]), public_repos=u["repositories"]["totalCount"],
                 active=sum(1 for _, c in days if c), longest=longest, current=current,
                 since=u["createdAt"][:4], langs=sorted(langs.items(), key=lambda kv: -kv[1][0]))
 
@@ -200,7 +199,7 @@ def build_overview(s):
     X, Y, CW, CH = 6, 6, 588, 390
     tiles = [(f"{s['total']:,}", "Contributions", "last 12 months", "#a78bfa"),
              (f"{s['commits']:,}", "Commits", "last 12 months", "#7dd3fc"),
-             (f"{s['prs']:,}", "Pull requests", "all time", "#f472b6"),
+             (f"{s['years']}", "Years on GitHub", f"since {s['since']}", "#f472b6"),
              (f"{s['repos_contrib']:,}", "Repos committed to", "last 12 months", "#10b981"),
              (f"{s['active']:,}", "Active days", "last 12 months", "#f59e0b"),
              (f"{s['longest']:,}", "Longest streak", "days in a row", "#38bdf8")]
@@ -212,7 +211,7 @@ def build_overview(s):
     b = [card3d("o", X, Y, CW, CH, rx=24, depth=12, accent="#38bdf8",
                 glow=f'<rect x="{X}" y="{Y}" width="{CW}" height="{CH}" rx="24" fill="url(#gl)"/>')]
     b.append(f'<text class="m in" x="32" y="46" fill="#7dd3fc" font-size="12" font-weight="700" letter-spacing="2">AT A GLANCE</text>'
-             f'<text class="t in" x="568" y="46" fill="{DIM}" font-size="12.5" text-anchor="end">on GitHub since {s["since"]}</text>')
+             f'<text class="t in" x="568" y="46" fill="{DIM}" font-size="12.5" text-anchor="end">public activity</text>')
     tw, th, gx, gy = 168, 116, 12, 22
     for i, (num, lab, sub, col) in enumerate(tiles):
         x = 32 + (i % 3) * (tw + gx)
@@ -279,7 +278,7 @@ def main():
     if not token:
         sys.exit("GITHUB_TOKEN is not set")
     s = summarize(fetch(token))
-    print(f"{USER}: {s['total']} contributions, {s['commits']} commits, {s['prs']} PRs, {len(s['langs'])} languages")
+    print(f"{USER}: {s['total']} contributions, {s['commits']} commits, {len(s['langs'])} languages")
     build_skyline(s)
     build_overview(s)
     build_languages(s)

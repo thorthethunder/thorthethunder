@@ -13,7 +13,7 @@
 <img src="./assets/title-about.svg?v=4" width="100%" alt="About me" />
 
 <p align="center">
-  <img src="./assets/about.svg?v=4" width="100%" alt="Lead Software Engineer with 7+ years building enterprise banking software on Java, Spring Boot, Angular and Oracle. Outside work, I build my own SaaS products and explore GenAI: multi-agent systems, Spring AI and local LLMs." />
+  <img src="./assets/about.svg?v=5" width="100%" alt="Lead Software Engineer with 7+ years building enterprise banking software on Java, Spring Boot, Angular and Oracle. Outside work, I build my own SaaS products and explore GenAI: multi-agent systems, Spring AI and local LLMs." />
 </p>
 
 <br />
@@ -21,7 +21,7 @@
 <img src="./assets/title-stack.svg?v=4" width="100%" alt="Tech stack" />
 
 <p align="center">
-  <img src="./assets/tech-stack.svg?v=4" width="100%" alt="Tech stack: Java, Spring Boot, Hibernate, Struts, REST, Microservices, Angular, TypeScript, JavaScript, HTML5, CSS3, jQuery, Oracle, PostgreSQL, Docker, Spring AI, Ollama, OpenAI, vLLM, RAG/MCP" />
+  <img src="./assets/tech-stack.svg?v=5" width="100%" alt="Tech stack: Java, Spring Boot, Hibernate, Struts, REST, Microservices, Angular, TypeScript, JavaScript, HTML5, CSS3, jQuery, Oracle, PostgreSQL, Docker, Playwright, Spring AI, Ollama, OpenAI, vLLM, RAG/MCP" />
 </p>
 
 <br />
@@ -53,7 +53,7 @@
   <img src="./assets/stats-skyline.svg" width="100%" alt="Contribution activity over the last year, shown as a 3D skyline" />
 </p>
 <p align="center">
-  <img src="./assets/stats-overview.svg" width="49%" alt="GitHub stats: contributions, commits, pull requests, active days and streaks" />
+  <img src="./assets/stats-overview.svg" width="49%" alt="GitHub stats: contributions, commits, repos, years on GitHub, active days and streaks" />
   <img src="./assets/stats-languages.svg" width="49%" alt="Top languages across public repositories" />
 </p>
 

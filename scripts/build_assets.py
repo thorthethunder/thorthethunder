@@ -121,9 +121,9 @@ def iso_block(cx, cy, a, t, top, left, right, stroke="#ffffff", extra=""):
             f'stroke="{stroke}" stroke-opacity=".35" stroke-width="1"/></g>')
 
 
-def pill(x, y, label, color, size=12.5, h=26, text_fill="#e2e8f0", depth=3):
+def pill(x, y, label, color, size=12.5, h=26, text_fill="#e2e8f0", depth=3, pad=26):
     """3D chip: a small extruded capsule. Returns (svg, width)."""
-    w = text_w(label, size, True) + 26
+    w = text_w(label, size, True) + pad
     r = h / 2
     s = (f'<rect x="{x:.1f}" y="{y + depth}" width="{w:.1f}" height="{h}" rx="{r}" fill="{color}" fill-opacity=".28"/>'
          f'<rect x="{x:.1f}" y="{y}" width="{w:.1f}" height="{h}" rx="{r}" fill="#121735"/>'
@@ -138,7 +138,7 @@ def pill(x, y, label, color, size=12.5, h=26, text_fill="#e2e8f0", depth=3):
 def pill_row(x0, y, labels, color, max_x, gap=8, row_gap=34, **kw):
     out, x = [], x0
     for lab in labels:
-        w = text_w(lab, kw.get("size", 12.5), True) + 26
+        w = text_w(lab, kw.get("size", 12.5), True) + kw.get("pad", 26)
         if x + w > max_x:
             x, y = x0, y + row_gap
         s, w = pill(x, y, lab, color, **kw)
@@ -372,9 +372,9 @@ def build_about():
     # work / side
     b.append('<g class="in" style="animation-delay:.3s">' + card3d("d", 620, 192, 572, 176, accent="#f59e0b"))
     b.append('<text class="m" x="648" y="228" fill="#fbbf24" font-size="12" font-weight="700" letter-spacing="2">AT WORK</text>')
-    b.append(pill_row(648, 240, ["ACH", "Payments", "Disputes", "Java", "Angular", "Oracle"], "#fbbf24", 1180, size=13, h=28, text_fill="#fde68a")[0])
+    b.append(pill_row(648, 240, ["ACH", "Payments", "Disputes", "Java", "Angular", "Oracle"], "#fbbf24", 1180, gap=6, size=12, pad=18, h=28, text_fill="#fde68a")[0])
     b.append('<text class="m" x="648" y="304" fill="#a78bfa" font-size="12" font-weight="700" letter-spacing="2">SIDE PROJECTS</text>')
-    b.append(pill_row(648, 316, ["Multi-agent AI", "Spring AI", "RAG", "MCP", "Ollama", "SaaS"], "#a78bfa", 1180, size=13, h=28, text_fill="#ddd6fe")[0])
+    b.append(pill_row(648, 316, ["Multi-agent AI", "Spring AI", "RAG", "MCP", "Ollama", "Playwright", "SaaS"], "#a78bfa", 1180, gap=6, size=12, pad=18, h=28, text_fill="#ddd6fe")[0])
     b.append('<path d="M1060 215a5.5 5.5 0 0 1 5.5 5.5c0 4.1-5.5 9.5-5.5 9.5s-5.5-5.4-5.5-9.5a5.5 5.5 0 0 1 5.5-5.5z" fill="#64748b"/>'
              '<circle cx="1060" cy="220.5" r="2" fill="#0d1126"/>'
              f'<text class="t" x="1166" y="228" fill="{MUTED}" font-size="13" text-anchor="end">Chennai, India</text></g>')
@@ -382,7 +382,7 @@ def build_about():
 
 
 # ---------------------------------------------------------------- tech stack
-CATS = [("BACKEND", "#f59e0b"), ("FRONTEND", "#ef4444"), ("DATA & DEVOPS", "#38bdf8"), ("AI & LLM · PERSONAL PROJECTS", "#a78bfa")]
+CATS = [("BACKEND", "#f59e0b"), ("FRONTEND", "#ef4444"), ("DATA, DEVOPS & TESTING", "#38bdf8"), ("AI & LLM · PERSONAL PROJECTS", "#a78bfa")]
 
 
 def build_tech():
