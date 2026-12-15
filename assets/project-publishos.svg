@@ -1,75 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="500" viewBox="0 0 590 500" role="img" aria-label="PublishOS — AI Content Intelligence &amp; Publishing">
-<style>
-  .t{font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Inter,Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-  .in{animation:in .8s cubic-bezier(.2,.8,.2,1) both}
-  .pulse{animation:pulse 2s ease-in-out infinite}
-  @keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-  .f{animation:in .6s cubic-bezier(.2,.8,.2,1) both}
-</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="540" viewBox="0 0 600 540" role="img" aria-label="PublishOS — AI Content Intelligence &amp; Publishing">
+<style>.t{font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Inter,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.in{animation:in .9s cubic-bezier(.2,.8,.2,1) both}
+.pulse{animation:pulse 2s ease-in-out infinite}
+.bob{animation:bob 6s ease-in-out infinite}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.f{animation:in .6s cubic-bezier(.2,.8,.2,1) both}</style>
 <defs>
-  <linearGradient id="p2bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#14112e"/></linearGradient>
-  <linearGradient id="p2ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
-  <linearGradient id="p2edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".7"/><stop offset=".4" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#ec4899" stop-opacity=".35"/></linearGradient>
-  <filter id="p2blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="50"/></filter>
-</defs>
-<clipPath id="p2clip"><rect width="590" height="500" rx="24"/></clipPath>
-<g clip-path="url(#p2clip)">
-  <rect width="590" height="500" fill="url(#p2bg)"/>
-  <circle cx="501.5" cy="0.0" r="160" fill="#a78bfa" opacity=".28" filter="url(#p2blur)"/>
-  <circle cx="88.50000000000001" cy="500.0" r="140" fill="#ec4899" opacity=".16" filter="url(#p2blur)"/>
-</g>
-<rect x=".75" y=".75" width="588.5" height="498.5" rx="23.5" fill="none" stroke="url(#p2edge)" stroke-width="1.5"/>
+<linearGradient id="pface" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2046"/><stop offset=".5" stop-color="#11163a"/><stop offset="1" stop-color="#0b0f26"/></linearGradient>
+<linearGradient id="pside" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".55"/><stop offset="1" stop-color="#05070f"/></linearGradient>
+<linearGradient id="psheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".11"/><stop offset=".35" stop-color="#ffffff" stop-opacity=".02"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="pbevel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".32"/><stop offset=".25" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#ffffff" stop-opacity=".02"/></linearGradient>
+<linearGradient id="pac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<linearGradient id="prim" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></linearGradient>
+<filter id="pshadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="pglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter><radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".3"/><stop offset=".55" stop-color="#a78bfa" stop-opacity="0"/></radialGradient><radialGradient id="glow2" cx="0" cy="1" r="1"><stop offset="0" stop-color="#ec4899" stop-opacity=".16"/><stop offset=".5" stop-color="#ec4899" stop-opacity="0"/></radialGradient></defs>
+<rect x="20" y="32" width="560" height="498" rx="24" fill="#000000" opacity=".55" filter="url(#pshadow)"/>
+<rect x="6" y="18" width="588" height="508" rx="24" fill="url(#pside)"/>
+<rect x="6.5" y="18.5" width="587" height="507" rx="24" fill="none" stroke="#a78bfa" stroke-opacity=".35"/>
+<rect x="6" y="6" width="588" height="508" rx="24" fill="url(#pface)"/>
+<rect x="6" y="6" width="588" height="508" rx="24" fill="url(#glow)"/><rect x="6" y="6" width="588" height="508" rx="24" fill="url(#glow2)"/>
+<rect x="6" y="6" width="588" height="508" rx="24" fill="url(#psheen)"/>
+<rect x="6.75" y="6.75" width="586.5" height="506.5" rx="23.25" fill="none" stroke="url(#pbevel)" stroke-width="1.5"/>
+<rect x="123.60000000000001" y="6" width="352.8" height="1.5" fill="url(#prim)"/>
 <g class="in">
-<rect x="32" y="32" width="60" height="60" rx="16" fill="url(#p2ac)"/>
-<rect x="32" y="32" width="60" height="30" rx="16" fill="#ffffff" fill-opacity=".14"/>
-<text class="t" x="62" y="70" fill="#ffffff" font-size="22" font-weight="800" text-anchor="middle" letter-spacing="-.5">PO</text>
-<text class="t" x="108" y="58" fill="#f8fafc" font-size="26" font-weight="800" letter-spacing="-.5">PublishOS</text>
-<text class="m" x="108" y="84" fill="#a78bfa" font-size="12" font-weight="700" letter-spacing="1">AI CONTENT INTELLIGENCE &amp; PUBLISHING</text>
+<ellipse cx="64" cy="102" rx="30" ry="6" fill="#000000" opacity=".5"/>
+<g><polygon points="32,52 64,68.0 64,90.0 32,74" fill="#a78bfa99"/><polygon points="96,52 64,68.0 64,90.0 96,74" fill="#0b1020"/><polygon points="64,36.0 96,52 64,68.0 32,52" fill="url(#pac)" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/></g>
+<text class="t" x="64" y="59" fill="#ffffff" font-size="20" font-weight="800" text-anchor="middle" transform="matrix(1 -.5 1 .5 64 52) translate(-64 -52)">PO</text>
+<text class="t" x="112" y="64" fill="#f8fafc" font-size="26" font-weight="800" letter-spacing="-.5">PublishOS</text>
+<text class="m" x="112" y="90" fill="#a78bfa" font-size="12" font-weight="700" letter-spacing="1">AI CONTENT INTELLIGENCE &amp; PUBLISHING</text>
 </g>
-<text class="t in" x="32" y="128" fill="#a3b0c4" font-size="15.5">An AI-powered content operating system helping creators and</text>
-<text class="t in" x="32" y="152" fill="#a3b0c4" font-size="15.5">businesses run content intelligence and publishing.</text>
-<text class="m" x="32" y="190" fill="#64748b" font-size="11.5" font-weight="700" letter-spacing="2">KEY FEATURES</text>
-<g class="f" style="animation-delay:0.10s">
-<rect x="32.0" y="208" width="253.0" height="26" rx="8" fill="#ffffff" fill-opacity=".035"/>
-<circle cx="46.0" cy="221" r="7" fill="#a78bfa" fill-opacity=".18"/>
-<path d="M42.5 221.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="t" x="60.0" y="225.5" fill="#dbe2ee" font-size="13.5">AI-assisted content intelligence</text></g>
-<g class="f" style="animation-delay:0.16s">
-<rect x="295.0" y="208" width="253.0" height="26" rx="8" fill="#ffffff" fill-opacity=".035"/>
-<circle cx="309.0" cy="221" r="7" fill="#a78bfa" fill-opacity=".18"/>
-<path d="M305.5 221.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="t" x="323.0" y="225.5" fill="#dbe2ee" font-size="13.5">Brand &amp; audience intelligence</text></g>
-<g class="f" style="animation-delay:0.22s">
-<rect x="32.0" y="242" width="253.0" height="26" rx="8" fill="#ffffff" fill-opacity=".035"/>
-<circle cx="46.0" cy="255" r="7" fill="#a78bfa" fill-opacity=".18"/>
-<path d="M42.5 255.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="t" x="60.0" y="259.5" fill="#dbe2ee" font-size="13.5">Platform-specific adaptation</text></g>
-<g class="f" style="animation-delay:0.28s">
-<rect x="295.0" y="242" width="253.0" height="26" rx="8" fill="#ffffff" fill-opacity=".035"/>
-<circle cx="309.0" cy="255" r="7" fill="#a78bfa" fill-opacity=".18"/>
-<path d="M305.5 255.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="t" x="323.0" y="259.5" fill="#dbe2ee" font-size="13.5">OAuth account connections</text></g>
-<g class="f" style="animation-delay:0.34s">
-<rect x="32.0" y="276" width="253.0" height="26" rx="8" fill="#ffffff" fill-opacity=".035"/>
-<circle cx="46.0" cy="289" r="7" fill="#a78bfa" fill-opacity=".18"/>
-<path d="M42.5 289.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="t" x="60.0" y="293.5" fill="#dbe2ee" font-size="13.5">Publishing &amp; scheduling</text></g>
-<g class="f" style="animation-delay:0.40s">
-<rect x="295.0" y="276" width="253.0" height="26" rx="8" fill="#ffffff" fill-opacity=".035"/>
-<circle cx="309.0" cy="289" r="7" fill="#a78bfa" fill-opacity=".18"/>
-<path d="M305.5 289.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="t" x="323.0" y="293.5" fill="#dbe2ee" font-size="13.5">Provider-neutral connectors</text></g>
-<g class="f" style="animation-delay:0.46s">
-<rect x="32.0" y="310" width="253.0" height="26" rx="8" fill="#ffffff" fill-opacity=".035"/>
-<circle cx="46.0" cy="323" r="7" fill="#a78bfa" fill-opacity=".18"/>
-<path d="M42.5 323.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="t" x="60.0" y="327.5" fill="#dbe2ee" font-size="13.5">Multi-tenant design</text></g>
-<rect x="32" y="358" width="526" height="1" fill="#ffffff" fill-opacity=".08"/>
-<rect x="32.0" y="376" width="76.8" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".35"/><text class="t" x="70.4" y="393.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">Java 21</text><rect x="115.8" y="376" width="105.8" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".35"/><text class="t" x="168.6" y="393.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">Spring Boot</text><rect x="228.5" y="376" width="76.8" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".35"/><text class="t" x="266.9" y="393.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">Angular</text><rect x="312.2" y="376" width="98.5" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".35"/><text class="t" x="361.5" y="393.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">PostgreSQL</text><rect x="417.8" y="376" width="69.5" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".35"/><text class="t" x="452.5" y="393.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">Docker</text><rect x="32.0" y="409" width="127.5" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".1" stroke="#a78bfa" stroke-opacity=".35"/><text class="t" x="95.8" y="426.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">AI Integration</text>
-<g>
-<circle class="pulse" cx="40" cy="462" r="4.5" fill="#22c55e"/>
-<text class="m" x="52" y="466.5" fill="#22c55e" font-size="12" font-weight="700" letter-spacing="1.5">LIVE ON GITHUB</text>
-<rect x="378.0" y="448" width="180.0" height="30" rx="15" fill="url(#p2ac)"/>
-<text class="t" x="468.0" y="468" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">View repository  →</text>
-</g></svg>
+<g class="bob" style="animation-delay:0.0s;opacity:0.9"><g><polygon points="512,80 538,93.0 538,99.0 512,86" fill="#1e1b4b"/><polygon points="564,80 538,93.0 538,99.0 564,86" fill="#0b1020"/><polygon points="538,67.0 564,80 538,93.0 512,80" fill="#ec4899" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/></g></g>
+<g class="bob" style="animation-delay:-0.5s;opacity:0.95"><g><polygon points="512,64 538,77.0 538,83.0 512,70" fill="#1e1b4b"/><polygon points="564,64 538,77.0 538,83.0 564,70" fill="#0b1020"/><polygon points="538,51.0 564,64 538,77.0 512,64" fill="#a78bfa" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/></g></g>
+<g class="bob" style="animation-delay:-1.0s;opacity:1"><g><polygon points="512,48 538,61.0 538,67.0 512,54" fill="#1e1b4b"/><polygon points="564,48 538,61.0 538,67.0 564,54" fill="#0b1020"/><polygon points="538,35.0 564,48 538,61.0 512,48" fill="url(#pac)" stroke="#ffffff" stroke-opacity=".35" stroke-width="1"/></g></g>
+<text class="t in" x="32" y="130" fill="#a3b0c4" font-size="15.5">An AI-powered content operating system helping creators and</text>
+<text class="t in" x="32" y="154" fill="#a3b0c4" font-size="15.5">businesses run content intelligence and publishing.</text>
+<text class="m" x="32" y="192" fill="#64748b" font-size="11.5" font-weight="700" letter-spacing="2">KEY FEATURES</text>
+<g class="f" style="animation-delay:0.10s"><rect x="32.0" y="212" width="263.0" height="26" rx="9" fill="#000000" fill-opacity=".35"/><rect x="32.0" y="210" width="263.0" height="26" rx="9" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".07"/><circle cx="46.0" cy="223" r="7.5" fill="#a78bfa" fill-opacity=".2"/><path d="M42.5 223.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text class="t" x="60.0" y="227.5" fill="#dbe2ee" font-size="13.5">AI-assisted content intelligence</text></g>
+<g class="f" style="animation-delay:0.16s"><rect x="305.0" y="212" width="263.0" height="26" rx="9" fill="#000000" fill-opacity=".35"/><rect x="305.0" y="210" width="263.0" height="26" rx="9" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".07"/><circle cx="319.0" cy="223" r="7.5" fill="#a78bfa" fill-opacity=".2"/><path d="M315.5 223.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text class="t" x="333.0" y="227.5" fill="#dbe2ee" font-size="13.5">Brand &amp; audience intelligence</text></g>
+<g class="f" style="animation-delay:0.22s"><rect x="32.0" y="246" width="263.0" height="26" rx="9" fill="#000000" fill-opacity=".35"/><rect x="32.0" y="244" width="263.0" height="26" rx="9" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".07"/><circle cx="46.0" cy="257" r="7.5" fill="#a78bfa" fill-opacity=".2"/><path d="M42.5 257.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text class="t" x="60.0" y="261.5" fill="#dbe2ee" font-size="13.5">Platform-specific adaptation</text></g>
+<g class="f" style="animation-delay:0.28s"><rect x="305.0" y="246" width="263.0" height="26" rx="9" fill="#000000" fill-opacity=".35"/><rect x="305.0" y="244" width="263.0" height="26" rx="9" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".07"/><circle cx="319.0" cy="257" r="7.5" fill="#a78bfa" fill-opacity=".2"/><path d="M315.5 257.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text class="t" x="333.0" y="261.5" fill="#dbe2ee" font-size="13.5">OAuth account connections</text></g>
+<g class="f" style="animation-delay:0.34s"><rect x="32.0" y="280" width="263.0" height="26" rx="9" fill="#000000" fill-opacity=".35"/><rect x="32.0" y="278" width="263.0" height="26" rx="9" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".07"/><circle cx="46.0" cy="291" r="7.5" fill="#a78bfa" fill-opacity=".2"/><path d="M42.5 291.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text class="t" x="60.0" y="295.5" fill="#dbe2ee" font-size="13.5">Publishing &amp; scheduling</text></g>
+<g class="f" style="animation-delay:0.40s"><rect x="305.0" y="280" width="263.0" height="26" rx="9" fill="#000000" fill-opacity=".35"/><rect x="305.0" y="278" width="263.0" height="26" rx="9" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".07"/><circle cx="319.0" cy="291" r="7.5" fill="#a78bfa" fill-opacity=".2"/><path d="M315.5 291.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text class="t" x="333.0" y="295.5" fill="#dbe2ee" font-size="13.5">Provider-neutral connectors</text></g>
+<g class="f" style="animation-delay:0.46s"><rect x="32.0" y="314" width="263.0" height="26" rx="9" fill="#000000" fill-opacity=".35"/><rect x="32.0" y="312" width="263.0" height="26" rx="9" fill="#ffffff" fill-opacity=".045" stroke="#ffffff" stroke-opacity=".07"/><circle cx="46.0" cy="325" r="7.5" fill="#a78bfa" fill-opacity=".2"/><path d="M42.5 325.2 l2.4 2.4 l4.3 -4.6" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><text class="t" x="60.0" y="329.5" fill="#dbe2ee" font-size="13.5">Multi-tenant design</text></g>
+<rect x="32" y="356" width="536" height="1" fill="#ffffff" fill-opacity=".08"/>
+<rect x="32.0" y="375" width="75.1" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".28"/><rect x="32.0" y="372" width="75.1" height="26" rx="13.0" fill="#121735"/><rect x="32.0" y="372" width="75.1" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/><rect x="45.0" y="373" width="49.1" height="1" fill="#ffffff" fill-opacity=".25"/><text class="t" x="69.6" y="389.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">Java 21</text>
+<rect x="115.1" y="375" width="97.6" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".28"/><rect x="115.1" y="372" width="97.6" height="26" rx="13.0" fill="#121735"/><rect x="115.1" y="372" width="97.6" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/><rect x="128.1" y="373" width="71.6" height="1" fill="#ffffff" fill-opacity=".25"/><text class="t" x="163.9" y="389.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">Spring Boot</text>
+<rect x="220.7" y="375" width="72.8" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".28"/><rect x="220.7" y="372" width="72.8" height="26" rx="13.0" fill="#121735"/><rect x="220.7" y="372" width="72.8" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/><rect x="233.7" y="373" width="46.8" height="1" fill="#ffffff" fill-opacity=".25"/><text class="t" x="257.1" y="389.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">Angular</text>
+<rect x="301.5" y="375" width="100.2" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".28"/><rect x="301.5" y="372" width="100.2" height="26" rx="13.0" fill="#121735"/><rect x="301.5" y="372" width="100.2" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/><rect x="314.5" y="373" width="74.2" height="1" fill="#ffffff" fill-opacity=".25"/><text class="t" x="351.6" y="389.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">PostgreSQL</text>
+<rect x="409.7" y="375" width="67.7" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".28"/><rect x="409.7" y="372" width="67.7" height="26" rx="13.0" fill="#121735"/><rect x="409.7" y="372" width="67.7" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/><rect x="422.7" y="373" width="41.7" height="1" fill="#ffffff" fill-opacity=".25"/><text class="t" x="443.6" y="389.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">Docker</text>
+<rect x="32.0" y="409" width="107.9" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".28"/><rect x="32.0" y="406" width="107.9" height="26" rx="13.0" fill="#121735"/><rect x="32.0" y="406" width="107.9" height="26" rx="13.0" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-opacity=".5"/><rect x="45.0" y="407" width="81.9" height="1" fill="#ffffff" fill-opacity=".25"/><text class="t" x="85.9" y="423.5" fill="#e2e8f0" font-size="12.5" font-weight="600" text-anchor="middle">AI Integration</text>
+<circle class="pulse" cx="40" cy="482" r="4.5" fill="#22c55e"/><text class="m" x="52" y="486.5" fill="#22c55e" font-size="12" font-weight="700" letter-spacing="1.5">LIVE ON GITHUB</text>
+<rect x="409.8" y="472" width="158.2" height="30" rx="15" fill="#ec4899" fill-opacity=".6"/><rect x="409.8" y="468" width="158.2" height="30" rx="15" fill="url(#pac)"/><rect x="423.8" y="469" width="130.2" height="10" rx="5" fill="#ffffff" fill-opacity=".22"/><text class="t" x="488.9" y="488" fill="#ffffff" font-size="13.5" font-weight="700" text-anchor="middle">View repository  →</text>
+</svg>
