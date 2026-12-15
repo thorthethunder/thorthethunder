@@ -50,15 +50,11 @@
 <img src="./assets/title-stats.svg?v=4" width="100%" alt="GitHub at a glance" />
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Contribution profile" />
+  <img src="./assets/stats-skyline.svg" width="100%" alt="Contribution activity over the last year, shown as a 3D skyline" />
 </p>
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats" />
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" alt="Productive time" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Repos per language" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most committed language" />
+  <img src="./assets/stats-overview.svg" width="49%" alt="GitHub stats: contributions, commits, pull requests, active days and streaks" />
+  <img src="./assets/stats-languages.svg" width="49%" alt="Top languages across public repositories" />
 </p>
 
 <p align="center">

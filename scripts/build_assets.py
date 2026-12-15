@@ -346,7 +346,7 @@ def build_about():
     b.append('<rect x="40" y="40" width="168" height="28" rx="14" fill="#22c55e" fill-opacity=".12" stroke="#22c55e" stroke-opacity=".35"/>'
              '<circle class="pulse" cx="58" cy="54" r="4.5" fill="#22c55e"/>'
              '<text class="t" x="70" y="59" fill="#86efac" font-size="12.5" font-weight="700" letter-spacing=".8">OPEN TO CONNECT</text>')
-    b.append(f'<text class="t" x="40" y="118" fill="{INK}" font-size="30" font-weight="800" letter-spacing="-.6">Hi, I\'m Thor <tspan fill="url(#hl)">— I build</tspan></text>')
+    b.append(f'<text class="t" x="40" y="118" fill="{INK}" font-size="30" font-weight="800" letter-spacing="-.6">Hi, I\'m Balakrishnan <tspan fill="url(#hl)">— I build</tspan></text>')
     b.append('<text class="t" x="40" y="154" fill="url(#hl)" font-size="30" font-weight="800" letter-spacing="-.6">products that ship.</text>')
     for y, line in ((200, "Lead Software Engineer with 7+ years building enterprise"),
                     (226, "banking software on Java, Spring Boot, Angular and Oracle."),

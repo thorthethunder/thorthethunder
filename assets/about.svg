@@ -54,7 +54,7 @@
 <rect x="8.75" y="8.75" width="586.5" height="358.5" rx="21.25" fill="none" stroke="url(#abevel)" stroke-width="1.5"/>
 <rect x="125.60000000000001" y="8" width="352.8" height="1.5" fill="url(#arim)"/>
 <rect x="40" y="40" width="168" height="28" rx="14" fill="#22c55e" fill-opacity=".12" stroke="#22c55e" stroke-opacity=".35"/><circle class="pulse" cx="58" cy="54" r="4.5" fill="#22c55e"/><text class="t" x="70" y="59" fill="#86efac" font-size="12.5" font-weight="700" letter-spacing=".8">OPEN TO CONNECT</text>
-<text class="t" x="40" y="118" fill="#f8fafc" font-size="30" font-weight="800" letter-spacing="-.6">Hi, I'm Thor <tspan fill="url(#hl)">— I build</tspan></text>
+<text class="t" x="40" y="118" fill="#f8fafc" font-size="30" font-weight="800" letter-spacing="-.6">Hi, I'm Balakrishnan <tspan fill="url(#hl)">— I build</tspan></text>
 <text class="t" x="40" y="154" fill="url(#hl)" font-size="30" font-weight="800" letter-spacing="-.6">products that ship.</text>
 <text class="t" x="40" y="200" fill="#94a3b8" font-size="16">Lead Software Engineer with 7+ years building enterprise</text>
 <text class="t" x="40" y="226" fill="#94a3b8" font-size="16">banking software on Java, Spring Boot, Angular and Oracle.</text>
