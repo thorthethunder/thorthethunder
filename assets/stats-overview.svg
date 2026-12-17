@@ -55,5 +55,5 @@
 <text class="t" x="411.2" y="260.2" fill="#134256" fill-opacity="0.68" font-size="36" font-weight="800" letter-spacing="-1">13</text>
 <text class="t" x="410.6" y="259.1" fill="#134256" fill-opacity="0.84" font-size="36" font-weight="800" letter-spacing="-1">13</text>
 <text class="t" x="410" y="258" fill="#38bdf8" font-size="36" font-weight="800" letter-spacing="-1">13</text><text class="t" x="410" y="286" fill="#e2e8f0" font-size="14" font-weight="700">Longest streak</text><text class="t" x="410" y="304" fill="#64748b" font-size="12">days in a row</text></g>
-<g class="in"><rect x="32" y="348" width="528" height="34" rx="17" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".1"/><circle class="pulse" cx="52" cy="365" r="5" fill="#22c55e"/><text class="t" x="66" y="370" fill="#cbd5e1" font-size="13.5"><tspan font-weight="700" fill="#f8fafc">Current streak: 1 day</tspan>  ·  7 public repositories</text></g>
+<g class="in"><rect x="32" y="348" width="528" height="34" rx="17" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".1"/><circle class="pulse" cx="52" cy="365" r="5" fill="#64748b"/><text class="t" x="66" y="370" fill="#cbd5e1" font-size="13.5"><tspan font-weight="700" fill="#f8fafc">Current streak: 0 days</tspan>  ·  7 public repositories</text></g>
 </svg>
